@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LuxeScents – Luxury Perfume Store</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #0a0a0a;
+      color: #fff;
+    }
+    header {
+      background: linear-gradient(90deg, #000, #3a2a1a);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      color: #d4af37;
+      letter-spacing: 2px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #d4af37;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1504553101389-38b7e51b50ce') center/cover no-repeat;
+      height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 3em;
+      color: #fff;
+      background-color: rgba(0, 0, 0, 0.5);
+      padding: 1rem 2rem;
+      border-radius: 10px;
+    }
+    .collection {
+      padding: 3rem 2rem;
+      background: #111;
+    }
+    .collection h2 {
+      text-align: center;
+      color: #d4af37;
+      margin-bottom: 2rem;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+    .product {
+      background: #1a1a1a;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+      text-align: center;
+      transition: 0.3s;
+    }
+    .product:hover {
+      transform: translateY(-5px);
+    }
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+      height: 300px;
+      object-fit: cover;
+    }
+    .product h3 {
+      color: #d4af37;
+    }
+    .product p {
+      color: #ccc;
+      font-size: 0.9em;
+    }
+    .product button {
+      background: #d4af37;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+    footer {
+      background: #000;
+      padding: 2rem;
+      text-align: center;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>LuxeScents</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#collection">Collection</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#login">Login</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Embrace the Essence of Luxury</h2>
+  </section>
+
+  <section class="collection" id="collection">
+    <h2>Our Luxury Collection</h2>
+    <div class="products">
+      <div class="product">
+        <img src="https://buyperfumeinbangladesh.com/wp-content/uploads/2017/01/Chanel-No.-5-EDP-for-Women-100ml-Bottle.png" alt="Chanel No. 5">
+        <h3>Chanel No. 5</h3>
+        <p>Timeless floral-aldehydic elegance. A symbol of sophistication.</p>
+        <strong>₹13,500</strong><br>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="https://media.ulta.com/i/ulta/2515592?h=500&w=500" alt="Gucci Bloom">
+        <h3>Gucci Bloom</h3>
+        <p>A garden in full bloom with jasmine and tuberose essence.</p>
+        <strong>₹11,200</strong><br>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="https://hips.hearstapps.com/hmg-prod/images/jadore1reedition1999-copy-64f0bd98014a4.jpg" alt="Dior J'adore">
+        <h3>Dior J'adore</h3>
+        <p>Radiant femininity with ylang-ylang, jasmine, and rose.</p>
+        <strong>₹12,900</strong><br>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="https://www.farmers.co.nz/INTERSHOP/static/WFS/Farmers-Shop-Site/-/Farmers-Shop/en_NZ/product/68/02/018/6802018_00_W1200_H1565.jpg" alt="Tom Ford Black Orchid">
+        <h3>Tom Ford Black Orchid</h3>
+        <p>Dark, rich notes of truffle, ylang-ylang, and blackcurrant.</p>
+        <strong>₹16,800</strong><br>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="https://www.yslbeauty.com.au/dw/image/v2/BFZM_PRD/on/demandware.static/-/Sites-ysl-master-catalog/default/dw447cad67/square/Fragrance/For%20Her/libre-eau-de-toilette/01.png" alt="YSL Libre">
+        <h3>YSL Libre</h3>
+        <p>Freedom in a bottle — lavender, orange blossom, and musk.</p>
+        <strong>₹10,999</strong><br>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="https://www.versace.com/on/demandware.static/-/Sites-ver-master-catalog/en_TH/v1760588737532/original/90_R740010-R100MLS_RNUL_20_Eros~EDT~100~ml-Accessories-Versace-online-store_0_1.jpg" alt="Versace Eros">
+        <h3>Versace Eros</h3>
+        <p>Fresh, woody, and slightly oriental — bold confidence.</p>
+        <strong>₹9,999</strong><br>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="padding:3rem 2rem; text-align:center;">
+    <h2 style="color:#d4af37;">About LuxeScents</h2>
+    <p style="max-width:700px; margin:1rem auto; color:#ccc;">LuxeScents curates only the most exquisite fragrances from the world’s top luxury houses — Chanel, Gucci, Dior, Tom Ford, YSL, and Versace. Our mission is to bring timeless sophistication and indulgence to every scent lover.</p>
+  </section>
+
+  <section id="contact" style="padding:3rem 2rem; text-align:center; background:#111;">
+    <h2 style="color:#d4af37;">Contact Us</h2>
+    <p>Email: support@luxescents.com | Phone: +91 99999 88888</p>
+  </section>
+
+  <section id="login" style="padding:3rem 2rem; text-align:center;">
+    <h2 style="color:#d4af37;">Login</h2>
+    <form id="login-form">
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username"><br><br>
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password"><br><br>
+      <button type="submit">Login</button>
+    </form>
+    <p id="login-error" style="color:red;"></p>
+  </section>
+
+  <footer>
+    <p> 2025 LuxeScents. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    const loginForm = document.getElementById('login-form');
+    loginForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const username = document.getElementById('username').value;
+      const password = document.getElementById('password').value;
+      // Add your login logic here
+      if (username === 'admin' && password === 'password') {
+        alert('Login successful!');
+      } else {
+        document.getElementById('login-error').innerText = 'Invalid credentials';
+      }
+    });
+  </script>
+</body>
+</html>
